@@ -1,0 +1,1 @@
+Thanks to **CSS parser / stringifier** module which helped us to parse the CSS files contents to get started quickly. The module is an open source project which can be found at this [link](https://github.com/reworkcss/css).
